@@ -142,7 +142,7 @@ class EfibootmgrV17(Efibootmgr):
 
 class EfibootmgrV18(Efibootmgr):
     def run(self):
-        output = subprocess_run_wrapper(["efibootmgr", "--unicode"]).strip().split('\n')
+        output = subprocess_run_wrapper(["efibootmgr"]).strip().split('\n')
         logging.debug(repr(output))
         return output
 
